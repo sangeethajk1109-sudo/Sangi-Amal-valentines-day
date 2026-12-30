@@ -68,7 +68,8 @@ Happy New Year, baby. Thank you for being my favourite part of the story. I love
   <section class="card">
     <h2>A tiny surprise… 🎁</h2>
     <p>There's one more thing I want you to know before you go into the new year.</p>
-    <button class="btn" onclick="document.getElementById('secret').style.display='block';this.style.display='none'">Tap to open your little surprise ♡</button>
+    <button class="btn" id="surpriseButton" onclick="revealSurprise()">Tap to open your little surprise ♡</button>
+    <div id="musicPlayer" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)" aria-hidden="true"></div>
     <div class="secret" id="secret">If I could make one wish at midnight, it would be for this New Year to be just the beginning of a lifetime with you. I wish for us to celebrate every New Year together, to make a million little memories, to laugh over silly things, hold hands through the hard days, and keep falling in love with each other in all the years ahead.
 
 I hope one day we won't have to count the miles or say goodnight through a screen. I want the ordinary things with you — sleepy mornings, random hugs, little dates, shared dreams, and a home filled with our laughter. I want to grow older with you and still look at you like you're my favourite person in the whole world.
@@ -77,5 +78,14 @@ So here's my wish, my boy: not just one beautiful year, but all the years — si
   </section>
   <div class="footer">SAME TWO HEARTS · ONE MORE YEAR · INFINITE LOVE ♡</div>
 </div>
+<script>
+function revealSurprise(){
+  document.getElementById('secret').style.display='block';
+  document.getElementById('surpriseButton').style.display='none';
+  // Start the official T-Series YouTube video after this user tap.
+  document.getElementById('musicPlayer').innerHTML =
+    '<iframe width="1" height="1" src="https://www.youtube-nocookie.com/embed/mt9xg0mmt28?autoplay=1&playsinline=1&loop=1&playlist=mt9xg0mmt28" title="Tum Se Hi background music" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+}
+</script>
 </body>
 </html>
