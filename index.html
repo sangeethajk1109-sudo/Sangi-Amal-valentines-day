@@ -52,12 +52,6 @@ And selfishly, I hope it brings us closer to the day when I don't have to wish f
 Happy New Year, baby. Thank you for being my favourite part of the story. I love you. ♡</p>
   </section>
   <section class="card">
-    <h2>Our little love soundtrack 🎧</h2>
-    <p>Because this song feels like a little piece of my heart whenever I think of you. Press play and imagine we're listening together. ♡</p>
-    <a class="btn" href="https://www.youtube.com/results?search_query=Tum+Se+Hi+Jab+We+Met+official+audio" target="_blank" rel="noopener noreferrer" style="text-decoration:none">♫ Play “Tum Se Hi” — Jab We Met</a>
-    <p style="font-size:12px;color:#d9cbe8;margin-top:13px">Opens the song on YouTube so you can enjoy the original recording.</p>
-  </section>
-  <section class="card">
     <h2>Little wishes I'm sending your way ✨</h2>
     <div class="grid">
       <div class="tile"><b>♡</b>May your days be full of happiness.</div>
@@ -79,12 +73,18 @@ So here's my wish, my boy: not just one beautiful year, but all the years — si
   <div class="footer">SAME TWO HEARTS · ONE MORE YEAR · INFINITE LOVE ♡</div>
 </div>
 <script>
+let musicStarted = false;
+function startBackgroundMusic(){
+  if (musicStarted) return;
+  musicStarted = true;
+  document.getElementById('musicPlayer').innerHTML =
+    '<iframe width="1" height="1" src="https://www.youtube-nocookie.com/embed/mt9xg0mmt28?autoplay=1&playsinline=1&loop=1&playlist=mt9xg0mmt28" title="Background music" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+}
+document.addEventListener('click', startBackgroundMusic, {once:true});
 function revealSurprise(){
   document.getElementById('secret').style.display='block';
   document.getElementById('surpriseButton').style.display='none';
-  // Start the official T-Series YouTube video after this user tap.
-  document.getElementById('musicPlayer').innerHTML =
-    '<iframe width="1" height="1" src="https://www.youtube-nocookie.com/embed/mt9xg0mmt28?autoplay=1&playsinline=1&loop=1&playlist=mt9xg0mmt28" title="Tum Se Hi background music" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+  startBackgroundMusic();
 }
 </script>
 </body>
