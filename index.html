@@ -40,10 +40,10 @@ h1 span{display:block;color:#d6c8ff;font-style:italic}
     <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your New Year note ✧</button>
   </section>
   <section class="card" id="letter">
-    <h2>Dear my boy, 💌</h2>
+    <h2>To my Ellam Ellam… 💌</h2>
     <p>Before the year turns its page, I just want to say thank you.
 
-Thank you, 2026, for bringing him into my life. I didn't know that one person could become such a lovely part of my everyday — my favourite notification, my biggest smile, and the person I wish I could run to whenever I miss him.
+Thank you, 2026, for bringing him into my life. I was never expecting you to come along, and I certainly wasn't expecting someone to become this precious to me. But somehow, life surprised me with you — my complete diamond, my unexpected blessing, and one of the most beautiful things I never knew I was waiting for. You became such a lovely part of my everyday — my favourite notification, my biggest smile, and the person I wish I could run to whenever I miss you.
 
 We may be celebrating from different places, but tonight my heart is right there with you. I hope 2027 is kind to you, brings you beautiful opportunities, makes you proud of yourself, and gives us more reasons to smile together.
 
@@ -63,7 +63,6 @@ Happy New Year, baby. Thank you for being my favourite part of the story. I love
     <h2>A tiny surprise… 🎁</h2>
     <p>There's one more thing I want you to know before you go into the new year.</p>
     <button class="btn" id="surpriseButton" onclick="revealSurprise()">Tap to open your little surprise ♡</button>
-    <div id="musicPlayer" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)" aria-hidden="true"></div>
     <div class="secret" id="secret">If I could make one wish at midnight, it would be for this New Year to be just the beginning of a lifetime with you. I wish for us to celebrate every New Year together, to make a million little memories, to laugh over silly things, hold hands through the hard days, and keep falling in love with each other in all the years ahead.
 
 I hope one day we won't have to count the miles or say goodnight through a screen. I want the ordinary things with you — sleepy mornings, random hugs, little dates, shared dreams, and a home filled with our laughter. I want to grow older with you and still look at you like you're my favourite person in the whole world.
@@ -73,18 +72,9 @@ So here's my wish, my boy: not just one beautiful year, but all the years — si
   <div class="footer">SAME TWO HEARTS · ONE MORE YEAR · INFINITE LOVE ♡</div>
 </div>
 <script>
-let musicStarted = false;
-function startBackgroundMusic(){
-  if (musicStarted) return;
-  musicStarted = true;
-  document.getElementById('musicPlayer').innerHTML =
-    '<iframe width="1" height="1" src="https://www.youtube-nocookie.com/embed/mt9xg0mmt28?autoplay=1&playsinline=1&loop=1&playlist=mt9xg0mmt28" title="Background music" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>';
-}
-document.addEventListener('click', startBackgroundMusic, {once:true});
 function revealSurprise(){
   document.getElementById('secret').style.display='block';
   document.getElementById('surpriseButton').style.display='none';
-  startBackgroundMusic();
 }
 </script>
 </body>
